@@ -65,6 +65,10 @@ pickles = [
     "zstandard>=0.23.0",
 ]
 
+[tool.uv.dependency-groups]
+# Patched Pillow releases need Python 3.11, but kaleido itself supports 3.9
+pickles = {requires-python = ">=3.11"}
+
 [tool.ruff.lint]
 select = ["ALL"]
 ignore = [
