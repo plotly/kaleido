@@ -1,5 +1,9 @@
 ## Unreleased
 
+### Fixed
+- Fix `ValueError: Invalid format` when `path` is an existing directory whose name has a dot, such as `2024.01.31` [[#484](https://github.com/plotly/kaleido/pull/484)], with thanks to @RaphaelFakhri for the contribution!
+  - The image format now falls back to the default, including for a directory named like a format, such as `plots.svg`
+
 ## v1.5.2 -- 2026-11-18
 
 ### Fixed
